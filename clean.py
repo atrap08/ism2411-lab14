@@ -1,4 +1,18 @@
 """
+Self-Assessment Reflection Questions
+Student Name: Aidan John Trapani
+
+1. Which of the three cleaning decisions — drop, fill, or flag — feels most ambiguous to you? What additional information would you want before making that call on real data?
+Answer: Filling missing values feels the most ambiguous because imputing values (like using mean or median) can introduce bias or distort relationships if the data is not missing at random. Before making that call on real data, I would want business context, domain knowledge about how data was collected, and input from data owners to determine whether imputation or flagging is appropriate.
+
+2. Look at your comments. If someone who didn't know the dataset read your script, would they understand why you made each decision? Revise any comment that only says what you did without saying why.
+Answer: Yes, the script comments explain both the action taken and the underlying business logic, such as explaining why rows lacking essential identifiers are dropped and why placeholder values like 9,999 in quantity_sold are removed.
+
+3. After running describe(), what is the most important thing you noticed about this dataset that you did not expect when you first loaded it?
+Answer: The most surprising discovery from describe() was the extreme placeholder value of 9,999 in quantity_sold, as well as negative revenue numbers representing valid customer returns rather than errors.
+"""
+
+"""
 Data Cleaning Pipeline for Sales Data
 Lab 14 - ISM2411
 """
